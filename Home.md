@@ -1,0 +1,5 @@
+### Welcome to the hypixel-api-reborn wiki!
+
+hypixel-api-reborn is the only [Hypixel API](https://api.hypixel.net/) wrapper with intellisense support.
+
+If you need help, join out [Discord Server](https://stavzdev.xyz/projects/hypixelapireborn/support)
