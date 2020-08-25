@@ -5,8 +5,8 @@ Returns guild's data as [Guild](https://github.com/StavZ/hypixel-api-reborn/blob
 • [Guild Rank](https://github.com/StavZ/hypixel-api-reborn/blob/master/src/structures/Guild/GuildRank.js)
 
 ## Parameters
-1. 'name' | 'player' | 'id'
-2. Guild name | Player's nickname or UUID | Guild ID
+• 'name' | 'player' | 'id' <br>
+• Guild name | Player's nickname or UUID | Guild ID
 
 ## Example
 
