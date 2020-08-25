@@ -16,4 +16,4 @@ import { Client } from 'hypixel-api-reborn';
 const hypixel = new Client('API-KEY');
 ```
 # 3. API-KEY
-<a href="https://stavzdev.is-inside.me/cCMiZdoy.gif" target="_blank">https://stavzdev.is-inside.me/cCMiZdoy.gif</a>
+https://stavzdev.is-inside.me/cCMiZdoy.gif
