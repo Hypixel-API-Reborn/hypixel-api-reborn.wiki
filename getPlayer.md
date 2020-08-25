@@ -1,5 +1,3 @@
-# getPlayer
-
 ## Description
 Returns player's data as [Player](https://github.com/StavZ/hypixel-api-reborn/blob/master/src/structures/Player.js)
 
