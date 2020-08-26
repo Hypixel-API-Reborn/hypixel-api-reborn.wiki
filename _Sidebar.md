@@ -6,6 +6,10 @@
 • [getGuild](https://github.com/StavZ/hypixel-api-reborn/wiki/getGuild) <br>
 • [getFriends](https://github.com/StavZ/hypixel-api-reborn/wiki/getFriends) <br>
 • [getOnline](https://github.com/StavZ/hypixel-api-reborn/wiki/getOnline) <br>
+• [getStatus](https://github.com/StavZ/hypixel-api-reborn/wiki/getStatus) <br>
+• [getBoosters](https://github.com/StavZ/hypixel-api-reborn/wiki/getBoosters) <br>
 • [getWatchdogStats](https://github.com/StavZ/hypixel-api-reborn/wiki/getWatchdogStats) <br>
 • [getSkyblockProfiles](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockProfiles) <br>
-• [getBoosters](https://github.com/StavZ/hypixel-api-reborn/wiki/getBoosters) <br>
+• [getSkyblockAuctions](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockAuctions) <br>
+• [getSkyblockAuctionsByPlayer](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockAuctionsByPlayer) <br>
+• [getSkyblockBazaar](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockBazaar)
