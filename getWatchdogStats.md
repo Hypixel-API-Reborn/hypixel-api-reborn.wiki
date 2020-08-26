@@ -12,7 +12,7 @@ hypixel.getWatchdogStats().then((stats) => {
   if (stats.error) return console.log(stats.error);
   console.log(stats)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
