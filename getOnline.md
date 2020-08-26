@@ -12,7 +12,7 @@ hypixel.getOnline().then((online) => {
   if (online.error) return console.log(online.error);
   console.log(stats)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
