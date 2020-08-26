@@ -11,7 +11,7 @@ hypixel.getPlayer('StavZDev').then((player) => {
   if (player.error) return console.log(player.error);
   console.log(player)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
