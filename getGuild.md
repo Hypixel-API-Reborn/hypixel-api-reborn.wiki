@@ -16,7 +16,7 @@ hypixel.getPlayer('name', 'The Foundation').then((guild) => {
   if (guild.error) return console.log(guild.error);
   console.log(guild)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
