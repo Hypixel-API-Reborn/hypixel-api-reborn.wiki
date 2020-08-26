@@ -10,7 +10,7 @@ hypixel.getFriends('StavZDev').then((friends) => {
   // if an error occurred while fetching data (e.g. Player does not exist)
   if (friends.error) return console.log(friends.error);
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
