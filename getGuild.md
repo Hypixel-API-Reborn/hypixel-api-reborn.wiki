@@ -14,6 +14,7 @@ Returns guild's data as [Guild](https://github.com/StavZ/hypixel-api-reborn/blob
 hypixel.getPlayer('name', 'The Foundation').then((guild) => {
   // if an error occurred while fetching guild's data (e.g. Guild does not exist)
   if (guild.error) return console.log(guild.error);
+  console.log(guild)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key)
   console.log(e);
