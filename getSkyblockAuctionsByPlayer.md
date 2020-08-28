@@ -7,8 +7,6 @@ Returns list of player's auctions as Array of [Auction](https://github.com/StavZ
 ## Example
 ```js
 hypixel.getSkyblockAuctionsByPlayer('fd442403ab6c4406adf130eae59f6ab7').then((auctions) => {
-  // if an error occurred while fetching data
-  if (auctions.error) return console.log(auctions.error);
   console.log(auctions)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
