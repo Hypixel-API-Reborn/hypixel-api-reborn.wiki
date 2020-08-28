@@ -8,8 +8,6 @@ Returns list of auctions as Array of [Auction](https://github.com/StavZ/hypixel-
 
 ```js
 hypixel.getSkyblockAuctions().then((auctions) => {
-  // if an error occurred while fetching data
-  if (auctions.error) return console.log(auctions.error);
   console.log(auctions)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
@@ -17,8 +15,6 @@ hypixel.getSkyblockAuctions().then((auctions) => {
 })
 // get auctions by page
 hypixel.getSkyblockAuctions(10).then((auctions) => {
-  // if an error occurred while fetching data
-  if (auctions.error) return console.log(auctions.error);
   console.log(auctions)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
