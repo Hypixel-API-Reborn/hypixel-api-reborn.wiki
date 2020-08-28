@@ -8,8 +8,6 @@ Returns list of active boosters as Array of [Booster](https://github.com/StavZ/h
 
 ```js
 hypixel.getBoosters().then((boosters) => {
-  // if an error occurred while fetching data
-  if (boosters.error) return console.log(boosters.error);
   console.log(boosters)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
