@@ -7,11 +7,9 @@ Returns player's data as [Player](https://github.com/StavZ/hypixel-api-reborn/bl
 ## Example
 ```js
 hypixel.getPlayer('StavZDev').then((player) => {
-  // if an error occurred while fetching player's data (e.g. Player does not exist)
-  if (player.error) return console.log(player.error);
   console.log(player)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
+  // if an error occurred (e.g. Player does not exist, Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
