@@ -10,8 +10,6 @@ Returns list of products as Array of [Product](https://github.com/StavZ/hypixel-
 
 ```js
 hypixel.getSkyblockBazaar().then((products) => {
-  // if an error occurred while fetching data
-  if (products.error) return console.log(products.error);
   console.log(products)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
