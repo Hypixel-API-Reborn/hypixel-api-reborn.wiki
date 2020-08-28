@@ -12,12 +12,10 @@ Returns player's skyblock profiles as Array of [SkyblockProfile](https://github.
 
 ```js
 hypixel.getSkyblockProfiles('52d9a36f66ce4cdf9a56ad9724ae9fb4').then((profiles) => {
-  // if an error occurred while fetching data (e.g. Player does not exist, Malformed UUID)
-  if (profiles.error) return console.log(profiles.error);
   console.log(profiles)
   console.log(profiles[0].members[0])
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key)
+  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
