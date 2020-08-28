@@ -8,9 +8,7 @@ Returns current player count as [Number](https://developer.mozilla.org/en-US/doc
 
 ```js
 hypixel.getOnline().then((online) => {
-  // if an error occurred while fetching data
-  if (online.error) return console.log(online.error);
-  console.log(stats)
+  console.log(online)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
   console.log(e);
