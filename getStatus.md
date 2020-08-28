@@ -8,8 +8,6 @@ Returns player's status as [Status](https://github.com/StavZ/hypixel-api-reborn/
 
 ```js
 hypixel.getStatus('StavZDev').then((status) => {
-  // if an error occurred while fetching data
-  if (status.error) return console.log(status.error);
   console.log(status)
 }).catch(e => {
   // if an error occurred (e.g. Invalid API key, Connection Timed Out)
