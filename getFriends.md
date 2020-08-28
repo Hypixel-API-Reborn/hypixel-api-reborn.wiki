@@ -7,10 +7,9 @@ Returns player's friend list as Array of [Friend](https://github.com/StavZ/hypix
 ## Example
 ```js
 hypixel.getFriends('StavZDev').then((friends) => {
-  // if an error occurred while fetching data (e.g. Player does not exist)
-  if (friends.error) return console.log(friends.error);
+  console.log(friends)
 }).catch(e => {
-  // if an error occurred (e.g. Invalid API key, Connection Timed Out)
+  // if an error occurred (e.g. Player does not exist, Invalid API key, Connection Timed Out)
   console.log(e);
 })
 ```
