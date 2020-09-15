@@ -8,6 +8,7 @@
 • [getOnline](https://github.com/StavZ/hypixel-api-reborn/wiki/getOnline) <br>
 • [getStatus](https://github.com/StavZ/hypixel-api-reborn/wiki/getStatus) <br>
 • [getBoosters](https://github.com/StavZ/hypixel-api-reborn/wiki/getBoosters) <br>
+• [getKeyInfo](https://github.com/StavZ/hypixel-api-reborn/wiki/getKeyInfo) <br>
 • [getWatchdogStats](https://github.com/StavZ/hypixel-api-reborn/wiki/getWatchdogStats) <br>
 • [getSkyblockProfiles](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockProfiles) <br>
 • [getSkyblockAuctions](https://github.com/StavZ/hypixel-api-reborn/wiki/getSkyblockAuctions) <br>
