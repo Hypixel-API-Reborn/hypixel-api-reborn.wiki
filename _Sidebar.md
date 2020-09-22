@@ -1,6 +1,6 @@
 # Overview
 • [Home](https://github.com/StavZ/hypixel-api-reborn/wiki) <br>
-• [Installation & Setup](https://github.com/StavZ/hypixel-api-reborn/wiki/Installation-&-Setup)
+• [Installation & Setup](https://github.com/StavZ/hypixel-api-reborn/wiki/Installation-&-Setup) <br>
 • [How to handle errors](https://github.com/StavZ/hypixel-api-reborn/wiki/How-to-handle-errors)
 # Methods
 • [getPlayer](https://github.com/StavZ/hypixel-api-reborn/wiki/getPlayer) <br>
