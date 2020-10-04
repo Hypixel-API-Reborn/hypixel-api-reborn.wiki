@@ -1,3 +1,5 @@
+Works with hypixel-api-reborn v2.3.0 and newer.
+
 ```js
 const Errors = HypixelAPIReborn.Errors; // List of errors that can be returned.
 
