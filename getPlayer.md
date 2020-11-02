@@ -13,6 +13,14 @@ hypixel.getPlayer('StavZDev').then((player) => {
   console.log(e);
 })
 ```
+If you want player's guild in [Player](https://github.com/StavZ/hypixel-api-reborn/blob/master/src/structures/Player.js), you have to add an option. <br>
+It requires 2 API requests! (First - Player, Second - Guild)
+```js
+hypixel.getPlayer('StavZDev', { guild: true }).then((player) => {
+  // if player isn't in guild
+  console.log(player.guild) // null
+})
+```
 
 ## Example response
 ```js
