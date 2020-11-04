@@ -5,7 +5,7 @@ Returns player's data as [Player](https://github.com/StavZ/hypixel-api-reborn/bl
 • Player's nickname or UUID
 • Player search options (optional. *scroll to second example*)
 
-## Example
+## Examples
 ```js
 hypixel.getPlayer('StavZDev').then((player) => {
   console.log(player)
