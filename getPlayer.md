@@ -3,6 +3,7 @@ Returns player's data as [Player](https://github.com/StavZ/hypixel-api-reborn/bl
 
 ## Parameters
 • Player's nickname or UUID
+• Player search options (optional. *scroll to second example*)
 
 ## Example
 ```js
