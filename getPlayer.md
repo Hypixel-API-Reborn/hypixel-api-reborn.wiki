@@ -43,6 +43,7 @@ Player {
   achievementPoints: 4170,
   totalExperience: 25567778,
   level: 140.56,
+  guild: null,
   socialmedia: [
     { name: 'Twitter', link: 'https://twitter.com/StavZDev' },
     { name: 'YouTube', link: 'https://www.youtube.com/channel/UCQcOYjpXiDEWpb34eBtObtQ' },
